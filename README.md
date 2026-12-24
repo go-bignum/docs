@@ -7,7 +7,7 @@
 <https://go-bignum.github.io/docs/>.
 
 A [Hugo](https://gohugo.io/) site with the [tannevaled/hextra](https://github.com/tannevaled/hextra)
-fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.26.0),
+fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.27.0),
 built the same way as the [go-numerics documentation](https://github.com/go-numerics/docs),
 with go-bignum's branding. It documents
 [`go-bignum/bigfloat`](https://github.com/go-bignum/bigfloat), one section
@@ -47,7 +47,7 @@ names the source. Change the text in the library first, then here.
 | `layouts/_partials/custom/content-begin.html` | the outdated-version banner (reads `versions.json`) |
 | `layouts/_partials/favicons.html` | the brand's favicons |
 | `assets/css/custom.css` | the brand magenta as Hextra's primary colour, the table headers |
-| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.26.0 |
+| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.27.0 |
 | `branding` | submodule: [go-bignum/brand](https://github.com/go-bignum/brand) (the mark, its PNGs and ICO) |
 | `scripts/publish-version.sh` | puts one build into a `gh-pages` checkout and rewrites `versions.json`, `latest` and the root redirect |
 
